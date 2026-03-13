@@ -1,0 +1,168 @@
+body {
+    color: #333333;
+    text-align: center;
+    margin: 0;
+}
+
+h1 {
+    font-size: 70px;
+    letter-spacing: 5px;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+h3 {
+    font-size: 28px;
+    margin: 0;
+}
+
+hr {
+    margin-bottom: 50px;
+    height: 5px;
+    width: 100px;
+    border: none;
+}
+
+
+#top {
+    color: #FFFFFF;
+    text-shadow: 4px 4px 6px #333333;
+    background-image: url(Portfolio/image/自分の部屋.png);
+    background-size: cover;
+    padding: 200px 0;
+}
+
+
+.about-1 {
+    margin-top: 40px;
+    position: relative;
+    top: 20px;
+}
+
+
+.blue-line {
+    background-color: #7bcbdc;
+    position: relative;
+    top: 20px;
+    width: 200px;
+}
+
+.about-sentence {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-left: 100px;
+  line-height: 2;
+  margin-bottom: 40px;
+  
+}
+
+.about-sentence img {
+  width: 200px;
+  height: auto;
+}
+
+
+
+
+.white-line {
+    background-color: #FFFFFF;
+    width: 200px;
+}
+
+#skills {
+    background-color: #7bcbdc;
+    padding: 100px;
+}
+
+#skills .skills-1 {
+    display: flex;
+    justify-content: center;
+    line-height: 2;
+}
+
+#skills .box {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    width: 15%;
+}
+
+#skills .box img {
+    display: block;
+    margin: 20px auto;
+}
+
+
+#portfolio {
+    background-color: #f6f6f6;
+    padding: 100px;
+}
+
+#portfolio .first {
+    display: flex;
+    justify-content: center;
+}
+
+#portfolio .second {
+    display: flex;
+    justify-content: center;
+}
+
+#portfolio .third {
+    display: flex;
+    justify-content: center;
+}
+
+#portfolio .card {
+    background-color: #FFFFFF;
+    border-radius: 5px;
+    margin: 20px;
+    width: 100%;
+}
+
+#portfolio .card img {
+    border-radius: 5px 5px 0 0;
+    width: 100%;
+}
+
+header {
+background-color: #333333;
+display: flex;
+justify-content: space-between;
+padding: 5px;
+}
+
+header img {
+    height: 60px;
+}
+
+header ul {
+    margin: 4;
+    display: flex;
+}
+
+header ul li {
+    padding: 0 20px;
+}
+
+header ul li a {
+    color: #FFFFFF;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+header ul li a:hover {
+    color: #7BC3D1;
+}
+
+footer {
+    background-color: #333333;
+    color: #FFFFFF;
+    padding: 10px;
+}
+
